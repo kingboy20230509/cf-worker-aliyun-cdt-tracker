@@ -12,12 +12,6 @@
       "id": "7e441022cdb6448b882569c832a4eb78"
     }
   ],
-  "services": [
-    {
-      "binding": "WEBHOOK_RELAY",
-      "service": "wecom-webhook-relay"
-    }
-  ],
   "vars": {
     "REGION_ID": "ap-northeast-1",
     "ECS_INSTANCE_ID": "i-6weastbpfzlc66fy7jft",
